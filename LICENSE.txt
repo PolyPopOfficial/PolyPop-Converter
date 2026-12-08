@@ -1,4 +1,4 @@
-PolyPop! Converter v0.0.1
+PolyPop! Converter v0.0.2
 Copyright (c) PolyPop!. All rights reserved.
 
 This program is provided for converting your own PolyPop! projects. The converter source code is not released

@@ -1,5 +1,21 @@
 # Changelog
 
+## v0.0.2 - Cross-platform release
+
+### Platforms
+- **Supported:** Windows 10/11 x64 (zip), Linux x64 (AppImage), macOS Apple silicon arm64 (dmg, not notarized). Each was built, started, and converted a `.polypop` file with a non-ASCII name to FBX on a real build runner.
+- **Experimental:** macOS Intel x64 (dmg) and Linux ARM64 (AppImage). Both were built but not run on a real device.
+- macOS packages are not notarized by Apple. See the README for how to open them.
+
+### Changed
+- File names are normalized to Unicode NFC, so Korean, Chinese and Japanese names match on file systems that return decomposed names (for example macOS).
+- The Windows executable is now `PolyPop Converter.exe` (it was `PolyPopConverter.exe`).
+- Zstandard decompression uses the Node.js built-in on every platform. No extra decoder is shipped.
+- Version number is 0.0.2.
+
+### Known issues
+- The "About" text in Settings still shows version 0.0.1 in this release.
+
 ## v0.0.1 - First public release
 
 First release of PolyPop! Converter, a standalone Windows program that converts PolyPop! `.polypop` projects to FBX.

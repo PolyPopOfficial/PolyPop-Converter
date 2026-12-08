@@ -8,7 +8,7 @@ The FBX writer, the .polypop reader and the user interface were written for this
    https://www.electronjs.org/
    The Electron runtime bundles Chromium (BSD-3-Clause and other licenses), Node.js (MIT) and their dependencies,
    including zstd (BSD-3-Clause, used through Node.js zlib). The full list is in LICENSES.chromium.html, which is
-   included next to PolyPopConverter.exe.
+   included next to "PolyPop Converter.exe" in the Windows package.
 
 2. three.js r180 - MIT License
    Copyright (c) 2010-2025 three.js authors.
@@ -32,4 +32,4 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY
 CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS
 IN THE SOFTWARE.
 
-Build-time tools (not shipped): @electron/packager (BSD-2-Clause).
+Build-time tools (not shipped): electron-builder (MIT License).
